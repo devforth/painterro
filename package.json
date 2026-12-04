@@ -1,6 +1,6 @@
 {
   "name": "painterro",
-  "version": "1.2.92",
+  "version": "1.2.93",
   "description": "HTML5 image editing widget (js paint plugin)",
   "main": "build/painterro.commonjs2.js",
   "repository": {
@@ -27,7 +27,7 @@
     "js paint plugin",
     "html5 canvas"
   ],
-  "homepage": "https://hinty.io/devforth/js-paint-plugin-for-your-website/",
+  "homepage": "https://devforth.io/insights/painterro-a-simple-js-paint-plugin-for-your-website/",
   "bugs": {
     "url": "https://github.com/devforth/painterro/issues",
     "email": "contact@devforth.io"

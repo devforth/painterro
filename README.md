@@ -66,14 +66,6 @@ Used by
       <br>
       <br>
     </td>
-    <td align="center"> 
-      <br>
-      <a href="https://fastdivs.com" ><img src="https://fastdivs.com/static/svg/logo.c1c15aa6d612.svg" height='100px' /></a>
-      <br>
-      <a href="https://fastdivs.com">FastDivs</a>
-      <br>
-      <br>
-    </td>
   </tr>
   </table>
   <br>
@@ -101,9 +93,7 @@ There is no promise that it will be implemented soon or ever, but it is interest
 
 Usefull hints and tweaks 😋:
 
-- [Painterro JS paint features review on HINTY](https://hinty.io/devforth/js-paint-plugin-for-your-website/)
-- [Dark theme for Painterro JS paint](https://hinty.io/devforth/painterro-dark-theme/)
-- [Round buttons for Painterro JS paint](https://hinty.io/devforth/how-to-round-the-painterro-buttons/)
+- [Painterro JS paint features review](https://devforth.io/insights/painterro-a-simple-js-paint-plugin-for-your-website/)
 
 
 Table of contents
@@ -460,7 +450,7 @@ Saving image 💾
 ===============
 
 You should provide your own save handler, that will post/update image on server or will pass image to other
-frontend components. In this section we will provide several backend examples on python Flask (easiest web server for python). Anyway if you will face any python exception you can use super-helpfull [fixexception.com](https://fixexception.com/) service to fix any issue you will face 💪.
+frontend components. In this section we will provide several backend examples on python Flask (easiest web server for python).
 
 Binary saving
 -------------
@@ -614,8 +604,6 @@ document.onpaste = (event) => {
 };
 ```
 
-If you face any painterro errors (exceptions), please reffer to [Painterro page on FixJSError](https://fixjserror.com/package/painterro/)
-
 Development 🔨
 ==============
 
@@ -704,7 +692,7 @@ If you need add/edit icons in `res` folder, please after editing run:
 npm run buildfont
 ```
 
-For font generation we use method described here: [How to generate a webfont (automated setup)](https://hinty.io/brucehardywald/how-to-generate-a-webfont-automated-setup/)
+For font generation we use method described here: [How to generate a webfont (automated setup)](https://devforth.io/insights/how-to-generate-an-icon-webfont-automated-setup/)
 
 
 
@@ -718,8 +706,5 @@ If you want to say thank us [Patreon is here](https://www.patreon.com/devforth)
 
 [npm]: https://img.shields.io/npm/v/painterro.svg
 [npm-url]: https://npmjs.com/package/painterro
-
-[deps]: https://david-dm.org/webpack/painterro.svg
-[deps-url]: https://david-dm.org/webpack/painterro
 
 Supported by [DevForth](https://devforth.io) - Best quality, rapid,  modern tech development services
