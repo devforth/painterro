@@ -1381,6 +1381,11 @@ class PainterroProc {
             this.canvas.style.height = 'auto';
             this.ratioRelation = 0;
         }
+        // remember the fitted scale: zoom starts from it, and it is kept while text is being typed
+        this.zoomFactor = Math.min(
+          1,
+          this.wrapper.documentClientWidth / this.size.w,
+          this.wrapper.documentClientHeight / this.size.h);
         this.scroller.style.overflow = 'hidden';
     } else {
         if (this.zoom === false) {
