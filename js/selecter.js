@@ -503,10 +503,8 @@ ${Math.round(pxData[i][j][3] / s)})`;
       const ratio = this.canvas.clientWidth / this.canvas.getAttribute('width');
       this.setLeft(this.area.topl[0] * ratio);
       this.setTop(this.area.topl[1] * ratio);
-      this.setRight(this.area.el.clientWidth - (
-        (this.area.bottoml[0] - this.area.topl[0]) * ratio));
-      this.setBottom(this.area.el.clientHeight - (
-        (this.area.bottoml[1] - this.area.topl[1]) * ratio));
+      this.setRight(this.area.el.clientWidth - (this.area.bottoml[0] * ratio));
+      this.setBottom(this.area.el.clientHeight - (this.area.bottoml[1] * ratio));
     }
   }
 

@@ -11,6 +11,7 @@ export default class TextTool {
     this.input = this.el.querySelector('.ptro-text-tool-input');
     this.inputWrapper = this.el.querySelector('.ptro-text-tool-input-wrapper');
     this.inputWrapper.style.display = 'none';
+    this.active = false;
     this.isBold = main.params.defaultFontBold;
     this.isItalic = main.params.defaultFontItalic;
     this.strokeOn = main.params.defaultTextStrokeAndShadow;
@@ -239,8 +240,13 @@ export default class TextTool {
   }
 
   close() {
+    const wasActive = this.active;
     this.active = false;
     this.inputWrapper.style.display = 'none';
+    if (wasActive) {
+      // canvas scale is frozen while text is being typed (see adjustSizeFull), so fit it again
+      this.main.adjustSizeFull();
+    }
   }
 
   static code() {
